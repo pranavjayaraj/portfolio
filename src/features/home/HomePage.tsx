@@ -1,6 +1,6 @@
 import { create } from '../../shared/utils/StyleSheet';
 import { colors, typography } from '../../shared/constants/tokens';
-import { Cursor, Prompt, TermBlock } from '../../shared/components';
+import { Prompt, TermBlock } from '../../shared/components';
 
 const CONTACT_ROWS = [
   { key: 'EMAIL   ', value: 'pranavjayaraj7@gmail.com' },

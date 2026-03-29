@@ -1,7 +1,7 @@
 import type { ReactNode } from 'react';
 import { create } from '../../shared/utils/StyleSheet';
 import { colors, typography } from '../../shared/constants/tokens';
-import { Cursor, Prompt } from '../../shared/components';
+import { Prompt } from '../../shared/components';
 import { WORK_EXPERIENCE, SKILLS, CERTIFICATIONS } from './data';
 import type { ResumeEntry } from '../../types';
 

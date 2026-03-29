@@ -1,7 +1,7 @@
 import type { CSSProperties } from 'react';
 import { create } from '../../shared/utils/StyleSheet';
 import { colors, typography } from '../../shared/constants/tokens';
-import { Cursor, Prompt, Tag } from '../../shared/components';
+import { Prompt, Tag } from '../../shared/components';
 import { useHover } from '../../shared/hooks';
 import { PostCard } from './PostCard';
 import { useBlogPost } from './useBlogPost';

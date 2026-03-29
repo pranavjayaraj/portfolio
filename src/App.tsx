@@ -1,7 +1,7 @@
 import { create } from './shared/utils/StyleSheet';
 import { colors, typography } from './shared/constants/tokens';
 import { ErrorBoundary, TerminalInput } from './shared/components';
-import { Sidebar, TitleBar, StatusBar, BottomNav } from './navigation';
+import { Sidebar, TitleBar, StatusBar } from './navigation';
 import { useNavigationStore } from './store/useNavigationStore';
 import { HomePage } from './features/home';
 import { ProjectsPage } from './features/projects';
